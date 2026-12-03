@@ -1,9 +1,4 @@
 {
-  "mode": "packages",
-  "release": "2.8.0",
-  "scaffold_release": "2.8.0",
-  "source": "electron",
-  "project_type": "single",
   "files": [
     ".gitattributes",
     ".gitignore",
@@ -39,5 +34,6 @@
     "tests/app.e2e.ts",
     "tests/packaged.e2e.ts",
     "tsconfig.json"
-  ]
+  ],
+  "absent": []
 }

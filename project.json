@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "netmaps",
+  "description": "Netmaps Electron desktop application",
+  "kind": "manifesto",
+  "lifecycle": {
+    "stage": "develop"
+  },
+  "version": "0.0.0",
+  "locations": {
+    "github": "adaptivebehaviour/netmaps",
+    "drive": "projects/netmaps"
+  },
+  "manifesto": {
+    "mode": "packages",
+    "release": "2.8.0",
+    "scaffold_release": "2.8.0",
+    "source": "electron",
+    "project_type": "single"
+  }
+}
